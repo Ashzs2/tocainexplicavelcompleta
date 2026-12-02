@@ -1,0 +1,1 @@
+<hr><p class="center small">A Toca do Inexplicável · Fórum sobrenatural · © 1997-2026</p>
