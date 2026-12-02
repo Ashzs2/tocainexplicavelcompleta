@@ -47,37 +47,34 @@ if (isset($_POST["login"])) {
 ?>
 <!DOCTYPE html>
 <html lang="pt-BR" data-theme="dark">
-    <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Entrar :: A TOCA DO INEXPLICÁVEL</title>
-    <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
-    </head>
-    <body>
-    <div class="wrap">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar :: A TOCA DO INEXPLICÁVEL</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body><div class="wrap">
 <?php include "topo.php"; ?>
-    <main>
-    <div class="tabs">
-        <button type="button" class="btn tab active" data-target="loginBox">Login</button>
-        <button type="button" class="btn tab" data-target="regBox">Cadastro</button>
-    </div>
+<main>
+<div class="tabs">
+<button type="button" class="btn tab active" data-target="loginBox">Login</button>
+<button type="button" class="btn tab" data-target="regBox">Cadastro</button>
+</div>
 <?php if (!empty($erro)) echo '<p class="alert">'.h($erro).'</p>'; ?>
-    <section id="loginBox" class="panel">
-    <h2>&gt; LOGIN</h2>
-    <form method="post">
-        <label>Usuário <input type="text" name="username" required></label>
-        <label>Senha <input type="password" name="password" required></label>
-        <button class="btn" name="login">Entrar</button>
-    </form></section>
-    <section id="regBox" class="panel hidden">
-    <h2>&gt; CADASTRO</h2>
-    <form method="post">
-        <label>Usuário <input type="text" name="username" pattern="[A-Za-z0-9_]{3,20}" required></label>
-        <label>Senha <input type="password" name="password" minlength="6" required></label>
-        <label>Repetir senha <input type="password" name="password2" minlength="6" required></label>
-        <button class="btn" name="cadastro">Criar conta</button>
-    </form></section>
-    </main>
+<section id="loginBox" class="panel">
+<h2>&gt; LOGIN</h2>
+<form method="post">
+<label>Usuário <input type="text" name="username" required></label>
+<label>Senha <input type="password" name="password" required></label>
+<button class="btn" name="login">Entrar</button>
+</form></section>
+<section id="regBox" class="panel hidden">
+<h2>&gt; CADASTRO</h2>
+<form method="post">
+<label>Usuário <input type="text" name="username" pattern="[A-Za-z0-9_]{3,20}" required></label>
+<label>Senha <input type="password" name="password" minlength="6" required></label>
+<label>Repetir senha <input type="password" name="password2" minlength="6" required></label>
+<button class="btn" name="cadastro">Criar conta</button>
+</form></section>
+</main>
 <?php include "rodape.php"; ?>
-    </div> 
-</body>
-</html>
+</div></body></html>

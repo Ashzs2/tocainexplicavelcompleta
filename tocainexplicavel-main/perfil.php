@@ -31,50 +31,21 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 }
 ?>
-<!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
-    <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Perfil :: A TOCA DO INEXPLICÁVEL</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/app.js" defer></script>
-    </head>
-    <body>
-        <div class="wrap"><?php include "topo.php"; ?><main>
-            <section class="panel">
-    <h2>&gt; MEU PERFIL</h2>
+<!DOCTYPE html><html lang="pt-BR" data-theme="dark"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfil :: A TOCA DO INEXPLICÁVEL</title><link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head><body><div class="wrap"><?php include "topo.php"; ?><main><section class="panel">
+<h2>&gt; MEU PERFIL</h2>
 <?php if (isset($_GET["ok"])): ?><p class="ok">Perfil atualizado com sucesso!</p><?php endif; ?>
 <?php if (!empty($erro)) echo '<p class="alert">'.h($erro).'</p>'; ?>
-    <form method="post">
-    <label>Nome de usuário 
-        <input type="text" name="username" value="<?= h($dados['usuario']) ?>" required>
-    </label>
-    <label>Aniversário 
-        <input type="date" name="birthday" id="birthday" value="<?= h($dados['aniversario']) ?>" max="<?= date('Y-m-d') ?>">
-    </label>
-    <label>Idade (automática) 
-        <input type="text" id="age" readonly>
-    </label>
-    <label>Interesses 
-        <textarea name="interests" rows="3" maxlength="300"><?= h($dados['interesses']) ?></textarea>
-    </label>
-    <fieldset>
-        <legend>Você acredita em vida extraterrestre?</legend>
-    <label class="inline">
-        <input type="radio" name="believes" value="sim" <?= $dados['acredita']=="sim"?"checked":"" ?>> Sim
-    </label>
-    <label class="inline">
-        <input type="radio" name="believes" value="nao" <?= $dados['acredita']=="nao"?"checked":"" ?>> Não
-    </label>
-    <label class="inline">
-        <input type="radio" name="believes" value="talvez" <?= $dados['acredita']=="talvez"?"checked":"" ?>> Talvez
-    </label>
-    </fieldset>
-    <button class="btn">Salvar perfil</button>
-    </form>
-</section>
-</main>
-<?php include "rodape.php"; ?>
-    </div>
-</body>
-</html>
+<form method="post">
+<label>Nome de usuário <input type="text" name="username" value="<?= h($dados['usuario']) ?>" required></label>
+<label>Aniversário <input type="date" name="birthday" id="birthday" value="<?= h($dados['aniversario']) ?>" max="<?= date('Y-m-d') ?>"></label>
+<label>Idade (automática) <input type="text" id="age" readonly></label>
+<label>Interesses <textarea name="interests" rows="3" maxlength="300"><?= h($dados['interesses']) ?></textarea></label>
+<fieldset><legend>Você acredita em vida extraterrestre?</legend>
+<label class="inline"><input type="radio" name="believes" value="sim" <?= $dados['acredita']=="sim"?"checked":"" ?>> Sim</label>
+<label class="inline"><input type="radio" name="believes" value="nao" <?= $dados['acredita']=="nao"?"checked":"" ?>> Não</label>
+<label class="inline"><input type="radio" name="believes" value="talvez" <?= $dados['acredita']=="talvez"?"checked":"" ?>> Talvez</label>
+</fieldset><button class="btn">Salvar perfil</button>
+</form></section></main><?php include "rodape.php"; ?></div></body></html>
